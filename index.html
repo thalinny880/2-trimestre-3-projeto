@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css" />
+    <title>Descubra o mundo das aves</title>
+</head>
+<body>
+
+<!-- Tela inicial -->
+<div class="tela-inicial">
+    <h1>Descubra o mundo das aves</h1>
+    <div class="caixa-imagem">
+        <img src="https://estudandoabiologia.wordpress.com/wp-content/uploads/2012/10/arara-vermelha.jpg" 
+             alt="Imagem inicial do quiz"
+             width="500" 
+             height="300" />
+    </div>
+    <button id="btn-iniciar">Iniciar Quiz</button>
+</div>
+
+<!-- Quiz (inicialmente oculto) -->
+<div class="quiz" style="display:none;">
+    <div class="caixa-principal">
+        <h1>Descubra o mundo das aves</h1>
+        <div class="caixa-imagem">
+            <img src="" alt="Imagem da pergunta" />
+        </div>
+        <div class="caixa-perguntas"></div>
+        <div class="caixa-alternativas"></div>
+        <div class="caixa-resultado">
+            <p class="texto-resultado"></p>
+        </div>
+    </div>
+</div>
+
+<footer class="rodape">
+    <p>Quiz desenvolvido por: Thalinny &amp; Yasmin</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
